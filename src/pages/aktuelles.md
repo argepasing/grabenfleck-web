@@ -10,7 +10,17 @@ title: Aktuelles
 
 
 
+### Königsproklamation
 
+Am 1. Adventssonntag fand wieder unsere Jahresendfeier mit Königsproklamation statt. 
+
+Schützenkönig 2027 ist Georg Felbermayr sen., Wurstkönig ist Stefan Fendl und 
+
+Brezenkönigin Tanja v. Ehrenstein
+
+
+
+![](/images/uploads/dscf5467.jpg)
 
 Unsere Vereinsschützenkönigin Monika hat das "Double" geschafft und ist mit dem Luftgewehr-Auflage auch Gaukönigin geworden. Die Proklamation fand im Rahmen des diesjährigen Jahresempfangs statt. 
 
