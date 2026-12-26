@@ -8,6 +8,14 @@ title: Aktuelles
 
 ### *Aktuelle Termine findest du ganz unten auf der Seite.*
 
+### Neujahrsschießen
+
+Am 1. Januar verabschieden die Böllerschützen das alte Jahr und begrüßen das neue Jahr.
+
+Das Spektakel findet ab 17 Uhr vor dem Rathaus in Pasing statt.
+
+![](/images/uploads/böllerschützen1.jpg)
+
 
 
 ### Königsproklamation
@@ -17,8 +25,6 @@ Am 1. Adventssonntag fand wieder unsere Jahresendfeier mit Königsproklamation s
 Schützenkönig 2027 ist Georg Felbermayr sen., Wurstkönig ist Stefan Fendl und 
 
 Brezenkönigin Tanja v. Ehrenstein
-
-
 
 ![](/images/uploads/dscf5467.jpg)
 
